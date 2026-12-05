@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.cfs-australasia.com.ico",
     "slug": "cfs-website",
     "status": "up",
-    "uptime": "70.83%",
+    "uptime": "70.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "58.49%",
-    "time": 682,
-    "timeDay": 1114,
-    "timeWeek": 967,
-    "timeMonth": 1106,
-    "timeYear": 885,
+    "uptimeYear": "58.69%",
+    "time": 683,
+    "timeDay": 1001,
+    "timeWeek": 959,
+    "timeMonth": 1102,
+    "timeYear": 887,
     "dailyMinutesDown": {
       "2026-05-04": 1433,
       "2026-05-03": 1440,
@@ -165,8 +165,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   },
   {
@@ -181,9 +180,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.56%",
     "time": 641,
-    "timeDay": 627,
-    "timeWeek": 579,
-    "timeMonth": 598,
+    "timeDay": 625,
+    "timeWeek": 585,
+    "timeMonth": 597,
     "timeYear": 634,
     "dailyMinutesDown": {
       "2026-04-06": 214,
@@ -204,8 +203,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 763,
-    "timeDay": 885,
-    "timeWeek": 798,
+    "timeDay": 803,
+    "timeWeek": 797,
     "timeMonth": 828,
     "timeYear": 792,
     "dailyMinutesDown": {}
@@ -222,10 +221,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 780,
-    "timeDay": 779,
-    "timeWeek": 718,
-    "timeMonth": 730,
-    "timeYear": 776,
+    "timeDay": 770,
+    "timeWeek": 713,
+    "timeMonth": 726,
+    "timeYear": 775,
     "dailyMinutesDown": {}
   },
   {
@@ -239,10 +238,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.58%",
-    "time": 298,
-    "timeDay": 240,
-    "timeWeek": 335,
-    "timeMonth": 293,
+    "time": 299,
+    "timeDay": 285,
+    "timeWeek": 327,
+    "timeMonth": 292,
     "timeYear": 285,
     "dailyMinutesDown": {
       "2026-03-09": 60,
@@ -267,7 +266,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "grafana",
     "status": "down",
-    "uptime": "70.27%",
+    "uptime": "70.24%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -401,8 +400,8 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2026-12-04": 709,
+      "2026-12-05": 294,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -514,7 +513,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "argo",
     "status": "down",
-    "uptime": "77.56%",
+    "uptime": "77.53%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -525,7 +524,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-04": 709,
+      "2026-12-05": 294,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -888,8 +888,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   }
 ]
